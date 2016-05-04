@@ -7,9 +7,9 @@ We would like to make a basic first person shooting game with a player and npc o
 Our purpose is to hopefully entertain users of the game with it’s fun and interesting mechanics.
 
 ##Stakeholders:
- - Users:	
+ - *Users:*	
    - Game Players: The first step is to teach about how to play. Then they will need to be entertained by the game.
- - Other Stakeholders:
+ - *Other Stakeholders:*
    - Game distribution companies (ex. steam) because they will be responsible for getting the game out into the market.
    - Game testers. Provide feedback for game fixes and improvements.
    - Designers. People that contribute asset creation. Maybe on creative commons or other creative library
@@ -20,18 +20,18 @@ Our purpose is to hopefully entertain users of the game with it’s fun and inte
  - Unity is primary development tool for object/scene creation.
 
 ##Behavioral Requirements:
- - Moving and navigating the map
+ - *Moving and navigating the map*
    - Players will need to use keyboard keys to move accordingly
- - Shooting enemies
+ - *Shooting enemies*
    - There will be some click feature with the mouse that when pressed shoots a weapon and hits whatever is in the center of the screen (marked by crosshair).
- - Door opening
+ - *Door opening*
    - Press large and recognizable button that opens a door or loads next map.
- - Avoiding dangerous environmental features
+ - *Avoiding dangerous environmental features*
    - Navigate away from potentially dangerous zones that would damage such as map edges, lava, water, electricity, etc.
 
 
 ##Other Requirements:
- - The user will be able to pause the game. By pressing esc key.
+ - The user will be able to pause the game by pressing p or esc
  - Scoring system based off performance.
 
 ##Value:
