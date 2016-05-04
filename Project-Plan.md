@@ -45,6 +45,7 @@ We will use unity to create a game by using it’s built in features to create o
  - Different enemies strategically located throughout map to create challenge.
  - Weapons that can be used to obliterate enemies.
  - First camera for player object.
+
 ##Plan:
  1. Build first person player object that moves around and can damage a simple object when mouse button is clicked.
  2. Then design creative platforms/levels with more complicated setups.
