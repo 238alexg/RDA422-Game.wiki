@@ -1,9 +1,9 @@
-###Project 2 Proposal
+#Project 2 Proposal
 
 ##Proposal:
 We would like to make a basic first person shooting game with a player and npc objects that will fight back. We will use Unity to create objects and write scrips in C# that will allow this to happen.
 
-#Purpose of the Proposed System:
+##Purpose of the Proposed System:
 Our purpose is to hopefully entertain users of the game with it’s fun and interesting mechanics.
 
 ##Stakeholders:
