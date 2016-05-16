@@ -21,7 +21,6 @@
       - Enemy with health amount
       - Enemy gets deleted after shooting at it
       - Basic physical environment to walk around in
-
   - Outcome:
     - Completed all of the above!
     - Developed more plans for where to go from here, including refining our MVP and stretch goals.
