@@ -4,6 +4,9 @@ Welcome to the latest and greatest in first-person shooter gaming!
 
 Hope you like Nicolas Cage, you'll be seeing a lot of him very soon!
 
+Good luck!
+- RDA Gaming
+
 ##OBJECTIVE:
 Get to the victory platform with the most health possible!
 * Shoot and kill enemies to get score!
